@@ -1,33 +1,23 @@
-# Ex03 Time Table
-## Date:
+# Ex 04: Semester Slot Timetable
 
-## AIM
-To write a html webpage page to display your slot timetable.
+A Django project for displaying a weekly semester timetable.
 
-## ALGORITHM
-### STEP 1
-Create a Django-admin Interface.
+## Project source
 
-### STEP 2
-Create a static folder and inert HTML code.
+Download [the complete Django source archive](slot-timetable-source.zip) and extract it. The archive contains the project, app, HTML template, CSS, logo, and requirements file.
 
-### STEP 3
-Create a simple table using ```<table>``` tag in html.
+## Run locally
 
-### STEP 4
-Add header row using ```<th>``` tag.
+```powershell
+cd slot-timetable
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python manage.py runserver
+```
 
-### STEP 5
-Add your timetable using ```<td>``` tag.
+Open <http://127.0.0.1:8000/>. The timetable uses editable example subjects and period times; replace them in `timetable/views.py` with your official semester schedule before submitting it as a personal timetable.
 
-### STEP 6
-Execute the program using runserver command.
+## Template
 
-## PROGRAM
-
-
-## OUTPUT
-
-
-## RESULT
-The program for creating slot timetable using basic HTML tags is executed successfully.
+Started from [pandiyang123/slot](https://github.com/pandiyang123/slot).
