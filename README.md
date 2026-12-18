@@ -87,7 +87,7 @@ Execute the program using runserver command.
     </table>
 </body>
 </html>
-
+```
 ## OUTPUT
 
 <img width="1344" height="756" alt="exp 4" src="https://github.com/user-attachments/assets/96addf68-58a4-488f-b4a0-891e00a032e6" />
